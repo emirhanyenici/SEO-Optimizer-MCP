@@ -1,0 +1,33 @@
+{
+  "name": "seo-optimizer-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server exposing the SEO Optimizer's specialist agents (as prompts) and crawl tools (fetch_page, pagespeed, serp). Inference runs on the connecting client's own Claude — no API key, no central billing.",
+  "keywords": ["mcp", "modelcontextprotocol", "seo", "claude"],
+  "license": "MIT",
+  "author": "emirhanyenici",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emirhanyenici/SEO-Optimizer-MCP.git"
+  },
+  "homepage": "https://github.com/emirhanyenici/SEO-Optimizer-MCP#readme",
+  "bugs": "https://github.com/emirhanyenici/SEO-Optimizer-MCP/issues",
+  "bin": {
+    "seo-optimizer-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "cheerio": "^1.0.0",
+    "zod": "^3.25.0 || ^4.0.0"
+  }
+}
